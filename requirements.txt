@@ -1,0 +1,5 @@
+streamlit>=1.35,<2
+numpy>=1.26,<3
+Pillow>=10,<12
+torch>=2.2,<3
+transformers>=5.0,<6
